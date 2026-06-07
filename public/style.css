@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  background: #f4f4f4;
+}
+
+h1 {
+  text-align: center;
+}
+
+#coffee-list {
+  max-width: 500px;
+  margin: auto;
+}
+
+.coffee-item {
+  background: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  background: brown;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
